@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "734626567243",
+    "project_id": "nest-a6ae1",
+    "storage_bucket": "nest-a6ae1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734626567243:android:8429fac1c0c5812a47a9ce",
+        "android_client_info": {
+          "package_name": "com.nafi.securenest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnT1iQvlNYNj1OhKM0VDHh6vsFzUuncog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
